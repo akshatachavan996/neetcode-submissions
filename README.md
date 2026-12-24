@@ -4,12 +4,13 @@ My solutions to Data Structures & Algorithms problems from NeetCode, synced dire
 
 Structure📂
 
-Problems are organized automatically by topic and problem name :
-text
+Problems are organized automatically by topic and problem name:
+
+```text
 <Topic>/
 └── <problem-name>/
     └── submission-0.<ext>
-Use code with caution.
+```
 
 Progress✨
 
